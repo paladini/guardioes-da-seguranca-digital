@@ -3,6 +3,8 @@
 
 > **Programa educativo completo sobre segurança da informação desenvolvido para capacitar colaboradores em cibersegurança**
 
+[Clique aqui](https://paladini.github.io/guardioes-da-seguranca-digital/) para acessar o guia de "Guardiões da Segurança Digital".
+
 [![UDESC](https://img.shields.io/badge/UDESC-Universidade%20do%20Estado%20de%20Santa%20Catarina-blue)](https://www.udesc.br)
 [![Course](https://img.shields.io/badge/Curso-TADS-green)](https://www.udesc.br)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
